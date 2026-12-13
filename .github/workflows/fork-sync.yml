@@ -12,7 +12,7 @@ on:
 
 permissions:
   contents: write
-  workflows: write
+  # 上游改动 .github/workflows 时，必须用有 workflow 权限的仓库 Secret SYNC_PAT；默认 GITHUB_TOKEN 无此权限。
 
 concurrency:
   group: fork-sync
